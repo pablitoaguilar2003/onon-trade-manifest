@@ -1,0 +1,17 @@
+{
+  "trader_first_name": "Pablo",
+  "trader_last_name": "Aguilar Bautista",
+  "timestamp": "2026-12-03T02:57:49.685Z",
+  "trades": [
+    {
+      "ticker": "ONON",
+      "start_date": "2026-12-02",
+      "start_price": 30.74,
+      "end_date": "2026-12-09",
+      "target_price": 32.58,
+      "doi": "https://ais-dev-xo4lj4nbmplcxjycbyh3cl-833540226960.us-east1.run.app/assets/aistudio/ONON_Equity_Research_Paper__2__e8bee542.pdf",
+      "initiation_status_metric": 0,
+      "pct_diff_current_vs_target": -5.65
+    }
+  ]
+}
